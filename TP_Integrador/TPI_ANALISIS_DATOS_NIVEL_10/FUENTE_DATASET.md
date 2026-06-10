@@ -1,0 +1,1 @@
+Fuente de referencia: Student Performance Dataset - UCI Machine Learning Repository\nhttps://archive.ics.uci.edu/dataset/320/student+performance\n\nNota: el dataset fue ampliado a +5000 registros y ensuciado programáticamente para demostrar ETL robusto.
